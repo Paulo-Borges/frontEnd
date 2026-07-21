@@ -1,0 +1,60 @@
+<main>
+  <div>
+    <h1>Get Membros</h1>
+  </div>
+  <hr />
+  <table>
+    <thead>
+      <tr>
+        <th></th>
+        <th>Nome</th>
+        <th>idade</th>
+        <th>email</th>
+        <th>funcao</th>
+      </tr>
+    </thead>
+    <tBody>
+      @for (membro of membros$ | async; track membro.id) {
+        <tr>
+          <td>...</td>
+          <td>{{ membro.nome }}</td>
+          <td>{{ membro.idade }}</td>
+          <td>{{ membro.email }}</td>
+          <td>{{ membro.funcao }}</td>
+        </tr>
+      } @empty {
+        <p>Nenhum membro encontrado.</p>
+      }
+    </tBody>
+  </table>
+
+  <hr />
+
+  <div>
+    <h1>Get Temperatura</h1>
+  </div>
+  <hr />
+
+  <table>
+    <thead>
+      <tr>
+        <th>date</th>
+        <th>temperatureC</th>
+        <th>temperatureF</th>
+        <th>summary</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (temperatura of temperatura$ | async; track temperatura.date) {
+        <tr>
+          <td>{{ temperatura.date }}</td>
+          <td>{{ temperatura.temperatureC }}</td>
+          <td>{{ temperatura.temperatureF }}</td>
+          <td>{{ temperatura.summary }}</td>
+        </tr>
+      } @empty {
+        <p>Nenhuma temperatura encontrada.</p>
+      }
+    </tbody>
+  </table>
+</main>
