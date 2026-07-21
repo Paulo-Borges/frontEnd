@@ -1,22 +1,22 @@
-<main>
+<main class="flex flex-col justify-center text-center align-center">
   <div>
-    <h1>Get Membros</h1>
+    <h1 class="font-bold">Get Membros</h1>
   </div>
   <hr />
   <table>
     <thead>
-      <tr>
-        <th></th>
-        <th>Nome</th>
-        <th>idade</th>
-        <th>email</th>
-        <th>funcao</th>
+      <tr class="bg-zinc-100 text-start justify-start align-start">
+        <th class="text-start justify-start align-start">Id</th>
+        <th class="text-start justify-start align-start">Nome</th>
+        <th class="text-start justify-start align-start">Idade</th>
+        <th class="text-start justify-start align-start">Email</th>
+        <th class="text-start justify-start align-start">Função</th>
       </tr>
     </thead>
     <tBody>
       @for (membro of membros$ | async; track membro.id) {
-        <tr>
-          <td>...</td>
+        <tr class="text-start justify-start align-start">
+          <td>{{ membro.id }}</td>
           <td>{{ membro.nome }}</td>
           <td>{{ membro.idade }}</td>
           <td>{{ membro.email }}</td>
@@ -31,17 +31,17 @@
   <hr />
 
   <div>
-    <h1>Get Temperatura</h1>
+    <h1 class="font-bold mt-6">Get Temperatura</h1>
   </div>
   <hr />
 
   <table>
     <thead>
-      <tr>
-        <th>date</th>
-        <th>temperatureC</th>
-        <th>temperatureF</th>
-        <th>summary</th>
+      <tr class="bg-zinc-100">
+        <th>Date</th>
+        <th>Temperature C</th>
+        <th>Temperature F</th>
+        <th>Summary</th>
       </tr>
     </thead>
     <tbody>
